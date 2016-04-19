@@ -14,7 +14,7 @@ constructor(private _parser: X12Parser) { }
 
 #### Example
 ```typescript
-import { X12Parser, X12QueryEngine } from 'x12';
+import { X12Parser, X12QueryEngine } from 'x12/core';
 
 let rawEDI = '...';
 
