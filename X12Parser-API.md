@@ -17,7 +17,7 @@ constructor(private _strict: boolean) { }
 
 #### Example
 ```typescript
-import { X12Parser } from 'x12';
+import { X12Parser } from 'x12/core';
 
 let rawEDI = '...';
 
